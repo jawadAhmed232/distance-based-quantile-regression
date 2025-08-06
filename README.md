@@ -81,15 +81,8 @@ Edit `config.py` to modify:
 
 The hybrid model successfully learns to predict wider intervals when test samples are far from historical data in covariate space, validating the hypothesis that covariate uncertainty should drive interval width predictions.
 
-## Citation
-
-If you use this code, please cite:
-```
-[Your Name]. (2024). Distance-Based Quantile Regression for Electricity Price Forecasting. 
-GitHub repository: https://github.com/[YourUsername]/[RepoName]
-```
-
 ## Acknowledgments
 
 - Professor Hussain Kazmi for guidance and suggestions
+
 - Niels Vissers for the genetic matching implementation reference
